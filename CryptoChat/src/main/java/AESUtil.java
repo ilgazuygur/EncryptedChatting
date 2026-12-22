@@ -25,9 +25,10 @@ public class AESUtil {
     }
 
     //KeyGenerator is a tool that generates a new AES secret key
-    //Generating a hard coded 128 bit AES key and returning it as a SecretKey object
+    //Example key only, replace it with your own 16 character key before running the app
+    //Returning the 128 bit AES key as a SecretKey object
     public static SecretKey getFixedKey() throws Exception {
-        byte[] keyBytes = "1234567890123456".getBytes(); 
+        byte[] keyBytes = "xxxxxxxxxxxxxxxx".getBytes();
         return new SecretKeySpec(keyBytes, "AES");
     }   
 }

@@ -221,7 +221,7 @@ After running the app, test these features:
 
 * The app currently supports one server and one client.
 * Contacts are local labels for organizing chat history.
-* The AES key is hardcoded for simplicity.
+* The AES key in `AESUtil.java` is an example (`xxxxxxxxxxxxxxxx`). Replace it with your own 16 character key, and use the same key on both computers.
 * This is not production-level security.
 * Very large image files may not be suitable for sending.
 * Screenshot quality may depend on the operating system and screen permissions.
